@@ -9,6 +9,7 @@ There are some links to the tools used to create Artemis.
 Latest official Artemis documentation available here: https://pyartemis.readthedocs.io/en/latest/
 
 - https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html
+- https://www.writethedocs.org/guide/writing/beginners-guide-to-docs/#id1
 - http://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html
 - http://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html
 - https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html
