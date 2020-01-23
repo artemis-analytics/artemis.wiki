@@ -21,7 +21,7 @@ python -m unittest
 
 ## macOS
 
-To build Artemis with macOS, you need to update gcc and create a conda environment with all the dependencies.
+To build Artemis with macOS, you need to update gcc and create a conda environment with all the dependencies. These instructions assume that you are using macports (https://www.macports.org/). You can install it by following these instructions, according to your os version: https://www.macports.org/install.php.
 1) Create a conda environment from the environment-macos.yaml file.
 2) Install gcc9 from macports.
    ```
