@@ -30,17 +30,14 @@ To build Artemis with macOS, you need to update gcc and create a conda environme
    ```bash
    sudo port select --set gcc mp-gcc9
    ```
-3) Build fwfr and artemis.
+3) Build artemis. We haven't figured out how to build fwfr right now.
    ```bash
    mkdir <workspace>
    cd <workspace>
    git clone https://github.com/ryanmwhitephd/artemis.git
-   git clone https://github.com/ke-noel/fwfr.git
    conda env create -f artemis/environment-macos.yaml
    conda activate artemis-dev
-   cd fwfr
-   ./install.sh --source
-   cd ../artemis
+   cd ./artemis
    python setup.py build_ext --inplace install
    python -m unittest
    ```
