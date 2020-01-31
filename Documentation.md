@@ -11,6 +11,12 @@ Built-in "functions" for Sphinx: http://www.sphinx-doc.org/en/master/usage/restr
 
 The actual reStructured Text specification: https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html
 
+## Style
+Numpy style docstrings with the Napoleon extension. For more information on writing docstrings see the following:
+
+* https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html
+* https://docs.scipy.org/doc/numpy-1.15.0/docs/howto_document.html
+
 ## Environment
 To build Artemis documentation, you need to have Sphinx installed.
 ```
