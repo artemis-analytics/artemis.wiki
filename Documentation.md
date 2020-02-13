@@ -17,6 +17,17 @@ Numpy style docstrings with the Napoleon extension. For more information on writ
 * https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html
 * https://docs.scipy.org/doc/numpy-1.15.0/docs/howto_document.html
 
+### Modules
+Place a short docstring at the start of each module, after the license info. 
+
+### Classes
+Write the docstrings for the class, describing attributes, parameters passed to `__init__`, etc at the start of the class before the `__init__`. Do not write docstrings in the `__init__` function.
+
+### Methods
+Add docstrings describing function, parameters, returns and exceptions
+
+An example can be found in `artemis/algorithms/dummyalgo.py`
+
 ## Environment
 To build Artemis documentation, you need to have Sphinx installed.
 ```
@@ -26,3 +37,14 @@ You also need the Sphinx RTD Theme.
 ```
 conda install sphinx_rtd_theme -c conda-forge
 ```
+
+Make sure to build the package with any changes in docstring.
+```
+python setup.py build_ext --inplace install
+````
+Next, go to the `docs` directory and build
+```
+make clean
+make html
+```
+To check the documentation locally, open <path_to_artemis>/docs/_build/html/index.html
