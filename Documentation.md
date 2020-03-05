@@ -48,3 +48,23 @@ make clean
 make html
 ```
 To check the documentation locally, open <path_to_artemis>/docs/_build/html/index.html
+
+## How to publish
+Documentation is published on the readthdocs website, under the pyartemis project. As a maintainer, you are able to publish a variety of versions of the documentation.
+
+### Build master branch
+1) Go to the pyartemis project: https://readthedocs.org/projects/pyartemis/
+2) Under "Build a version", ensure "latest" is selected.
+3) Click "Build version" button.
+
+### Build a different branch
+1) Create the branch on github.
+2) Go to the pyartemis project: https://readthedocs.org/projects/pyartemis/
+3) Go to "Versions".
+4) Find the branch in the list "Activate a version" and click the "Activate" button. Please note, it can take a long time for the branch to appear if you have created it recently.
+5) Go to the "Overview" tab.
+6) Under "Build a version", ensure the branch you want is selected.
+7) Click "Build version" button.
+
+### View different version of the documentation
+Go to the https://pyartemis.readthedocs.io/en/latest/ website and click on the "v: latest" menu at the bottom left of the page. This will allow you to select different parameters, from HTML/PDF/EPUB downloads to versions of the documentation.
