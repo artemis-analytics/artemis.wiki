@@ -7,3 +7,5 @@ There are some links to the tools used to create Artemis.
 
 # Semantic Versioning Standard
 - https://semver.org/
+
+# Notes for Developers
