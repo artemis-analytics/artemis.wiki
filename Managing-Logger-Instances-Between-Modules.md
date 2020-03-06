@@ -20,13 +20,21 @@ logger.
     self.logger.setLevel(logging.INFO)
 
   def instantiate_handler(self):
-    hndlr = logging.StreamHandler()
-    hndlr.setLevel(logging.INFO)
-    self.logger.addHandler(hndlr)
+    """
+    This method handles building
+    the handler. 
+    """
+    hndlr = logging.StreamHandler() # Instantiate handler
+    hndlr.setLevel(logging.INFO) # Set logging level
+    self.logger.addHandler(hndlr) # Pass handler instance to logger
 
   def call_extern(self):
-    ext = ExternalModule()
-    ext.generate_log_events()
+    """
+    The external module is called
+    from this method here.
+    """
+    ext = ExternalModule() # Instantiate External
+    ext.generate_log_events() # Run
 
 if __name__ == "__main__":
   cc = CallingClass()
@@ -41,12 +49,20 @@ import logging
 module_logger = logging.getLogger("test_logger.testing")
 
 class testing():
+"""
+This class is our extern
+class that we want to get
+log events from.
+"""
 
-  def __init__(
+  def __init__(self):
     self.logger = logging.getLogger("test_logger.testing.testing)
     self.logger.info("Instantiated...")
 
   def generate_log_events(self):
+    """
+    Runs loop of logging activity.
+    """
     for i in range(4):
       self.logger.info(str(i))
       self.logger.info("Bleep")
