@@ -80,4 +80,4 @@ The output for this system will be as follows:
 2020-03-06 13:09:33,966 - test_logger.testing.testing - INFO - Bleep
 ```
 
-Currently, Artemis uses a modified variant of this approach, which involves the use of a custom logging facility. Further developments to the system, particularity external packages (ie: Artemis-Faker) will use the method described above. Following this approach allows individual modules to "snap in" to the existing logger, while also retaining the ability to run as fully independent modules.
+Currently, Artemis uses a modified variant of this approach, which involves the use of a custom logging facility.
