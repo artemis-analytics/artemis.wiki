@@ -49,3 +49,15 @@ To build Artemis with macOS, you need to update gcc and create a conda environme
 There's a conda-build feature that can test a package after it's built. We are currently using it in a naive fashion, via a run_test.py script.
 
 https://docs.conda.io/projects/conda-build/en/latest/resources/define-metadata.html#test-section
+
+## Linting
+
+Linting is enforced in a PR. Ensure the branch succeeds flake8 linter:
+```bash
+flake8 --exclude=artemis/io/protobuf artemis
+```
+
+Install the flake8 module to the conda environment
+```bash
+conda install flake8 -c conda-forge
+```
