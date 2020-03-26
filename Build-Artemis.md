@@ -78,6 +78,8 @@ pip install --upgrade git+https://github.com/psf/black.git
 
 Now run black from inside vim with the command `Black`
 
+Next, integrate flake8 with black using flake8-black
+conda install -c Conda-forge flake8-black
 Linting is enforced in a PR. Ensure the branch succeeds flake8 linter:
 ```bash
 flake8 --exclude=artemis/io/protobuf artemis
@@ -87,3 +89,8 @@ Install the flake8 module to the conda environment
 ```bash
 conda install flake8 -c conda-forge
 ```
+
+To learn more, see the links:
+https://pypi.org/project/flake8-black/
+https://black.readthedocs.io/en/stable/index.html
+https://github.com/junegunn/vim-plug
