@@ -52,6 +52,32 @@ https://docs.conda.io/projects/conda-build/en/latest/resources/define-metadata.h
 
 ## Linting
 
+We are recommending using black formatter along with flake8. 
+Vim integration with black is possible with vim python3.6+ support. 
+
+`brew install vim` will install vim with python3.6+ support.
+
+In your vimrc file, it is possible to use Vundle or plug to manage the plugin. The following will Autoinstall black for plug. 
+```
+"vim-plug
+if empty(glob('~/.vim/autoload/plug.vim'))
+  silent !curl -fLo ~/.vim/autoload/plug.vim --create-dirs
+    \ https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
+  autocmd VimEnter * PlugInstall --sync | source $MYVIMRC
+endif
+
+call plug#begin('~/.vim/plugged')
+Plug 'psf/black', { 'tag': '19.10b0' }
+call plug#end()
+```
+First start of vim, black should be installed in a virtualenv. There is a known error with the recent black vim master. A workaround for fixing black is mentioned here: https://github.com/psf/black/issues/1293#issuecomment-594459074
+```
+source ~/.vim/black/bin/activate  # make sure to install in the right venv
+pip install --upgrade git+https://github.com/psf/black.git
+```
+
+Now run black from inside vim with the command `Black`
+
 Linting is enforced in a PR. Ensure the branch succeeds flake8 linter:
 ```bash
 flake8 --exclude=artemis/io/protobuf artemis
