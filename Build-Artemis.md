@@ -49,6 +49,11 @@ To build Artemis with macOS, you need to update gcc and create a conda environme
 There's a conda-build feature that can test a package after it's built. We are currently using it in a naive fashion, via a run_test.py script.
 
 https://docs.conda.io/projects/conda-build/en/latest/resources/define-metadata.html#test-section
+### Upload Package
+
+Upload package, interacting with Anaconda.
+https://docs.anaconda.com/anaconda-cloud/user-guide/tasks/work-with-organizations/
+https://docs.anaconda.com/anaconda-cloud/user-guide/tasks/work-with-packages/#cloud-conda-packages
 
 ## Linting
 
