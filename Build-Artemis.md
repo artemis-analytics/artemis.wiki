@@ -52,7 +52,9 @@ https://docs.conda.io/projects/conda-build/en/latest/resources/define-metadata.h
 ### Upload Package
 
 Upload package, interacting with Anaconda.
+
 https://docs.anaconda.com/anaconda-cloud/user-guide/tasks/work-with-organizations/
+
 https://docs.anaconda.com/anaconda-cloud/user-guide/tasks/work-with-packages/#cloud-conda-packages
 
 ## Linting
