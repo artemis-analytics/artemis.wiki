@@ -1,4 +1,3 @@
-# GitHub Access with 2FA
 Highly recommend enabling 2FA with GitHub, preferably with something more reliable than SMS. Most of us use Authy (https://authy.com/) and some use Yubikeys (https://www.yubico.com/). Unfortunately, this disables the use of you username/password to authenticate when pushing to your repos from the cli. Instead you have to use a username/acces token, which is inconvenient.
 
 To solve this:
